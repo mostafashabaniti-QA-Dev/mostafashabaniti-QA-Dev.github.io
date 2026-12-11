@@ -150,7 +150,7 @@
       <div class="section__head reveal">
         <p class="eyebrow"><span class="eyebrow__num">03</span>Work</p>
         <h2 class="section__title">Projects.</h2>
-        <p class="section__lede">Four public repositories. Each one runs on its own, with no setup beyond a local build.</p>
+        <p class="section__lede">Five public repositories. The four application projects run from a local build; the database project needs a local PostgreSQL instance.</p>
       </div>
 
       <div class="cards">
@@ -173,6 +173,11 @@
         </article>
 
         <article class="card reveal">
+          <a class="card__demo" href="assets/demos/qa-automation-suite.mp4" target="_blank" rel="noopener noreferrer" aria-label="Play the full QA Automation Suite demo">
+            <video muted loop playsinline preload="metadata" poster="assets/demos/qa-automation-suite-poster.png">
+              <source src="assets/demos/qa-automation-suite.mp4" type="video/mp4">
+            </video>
+          </a>
           <p class="card__num" aria-hidden="true">02</p>
           <h3 class="card__title">QA Automation Suite</h3>
           <p class="card__desc">RestAssured API tests, a Selenium UI test and a JMeter load plan, all run against local fixtures.</p>
@@ -219,6 +224,18 @@
             <a class="card__link" href="https://mostafashabaniti-QA-Dev.github.io/chess-club/">Play the demo</a>
             <a class="card__link card__link--quiet" href="https://github.com/mostafashabaniti-QA-Dev/chess-club">GitHub</a>
           </div>
+        </article>
+
+        <article class="card reveal">
+          <p class="card__num" aria-hidden="true">05</p>
+          <h3 class="card__title">Container Terminal Analytics</h3>
+          <p class="card__desc">A PostgreSQL database for a container terminal: a 25-table schema in 3NF, 20 analytical queries across berth, crane, yard and receivables work, views and a stored procedure, and index work measured before and after (296 ms down to 93 ms on the daily moves query, 144 ms down to 13.8 ms on a selective lookup). A 45-check test suite checks the answers.</p>
+          <ul class="tags">
+            <li>PostgreSQL</li>
+            <li>SQL</li>
+            <li>Indexing</li>
+          </ul>
+          <a class="card__link" href="https://github.com/mostafashabaniti-QA-Dev/container-terminal-analytics">View on GitHub</a>
         </article>
 
       </div>
