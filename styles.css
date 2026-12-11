@@ -225,14 +225,21 @@ button:focus-visible {
 }
 
 .hero__eyebrow {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0 8px;
+  position: relative;
+  padding-left: 40px;
   font-size: 11.5px;
   letter-spacing: 0.19em;
+  line-height: 1.6;
   text-transform: uppercase;
   color: var(--ink-dim);
+}
+
+/* The rule hangs to the left, so a wrapped line stays aligned with the first. */
+.hero__eyebrow .rule {
+  position: absolute;
+  left: 0;
+  top: 0.75em;
+  margin: 0;
 }
 
 /* Each role stays on one line, so the eyebrow can only break between them. */
@@ -242,6 +249,7 @@ button:focus-visible {
 
 .hero__eyebrow-dot {
   color: var(--gold);
+  padding: 0 2px;
 }
 
 .hero__credentials {
@@ -268,7 +276,6 @@ button:focus-visible {
   height: 1px;
   background: var(--gold);
   flex: none;
-  margin-right: 4px;
 }
 
 .hero__title {
@@ -990,9 +997,9 @@ button:focus-visible {
   .hero__eyebrow,
   .hero__credentials { font-size: 10px; letter-spacing: 0.1em; }
 
-  .hero__eyebrow { gap: 0 6px; }
+  .hero__eyebrow { padding-left: 30px; line-height: 1.7; }
 
-  .rule { width: 22px; margin-right: 2px; }
+  .rule { width: 22px; }
 
   .hero__figure { max-width: 100%; margin: 0 12px 12px 0; }
 
