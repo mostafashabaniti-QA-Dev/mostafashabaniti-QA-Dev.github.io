@@ -554,6 +554,27 @@ button:focus-visible {
   margin-bottom: 14px;
 }
 
+.card__demo {
+  display: block;
+  margin-bottom: clamp(18px, 2.4vw, 24px);
+  border: 1px solid var(--line-soft);
+  border-radius: 2px;
+  overflow: hidden;
+  background: #08080f;
+  transition: border-color 0.3s var(--ease);
+}
+
+.card__demo:hover {
+  border-color: rgba(201, 168, 106, 0.5);
+}
+
+.card__demo video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
 .card__title {
   font-size: clamp(1.3rem, 2vw, 1.55rem);
   margin-bottom: 12px;

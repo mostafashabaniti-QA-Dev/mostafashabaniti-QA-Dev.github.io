@@ -129,6 +129,39 @@
     });
   }
 
+  /* --- project demos: play only while the card is on screen -------------- */
+
+  var demoVideos = Array.prototype.slice.call(
+    document.querySelectorAll(".card__demo video")
+  );
+
+  if (demoVideos.length) {
+    if (!("IntersectionObserver" in window)) {
+      demoVideos.forEach(function (video) {
+        video.controls = true;
+      });
+    } else {
+      var demoObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            var video = entry.target;
+            if (entry.isIntersecting) {
+              var playing = video.play();
+              if (playing && playing.catch) playing.catch(function () {});
+            } else {
+              video.pause();
+            }
+          });
+        },
+        { threshold: 0.4 }
+      );
+
+      demoVideos.forEach(function (video) {
+        demoObserver.observe(video);
+      });
+    }
+  }
+
   /* --- close the mobile nav gap: keep the brand honest on scroll -------- */
   if (navLinks.length) {
     navLinks.forEach(function (link) {
