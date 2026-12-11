@@ -766,6 +766,22 @@ button:focus-visible {
   border-bottom-color: var(--gold-bright);
 }
 
+.contact__actions {
+  margin-top: clamp(22px, 3vw, 30px);
+}
+
+.contact__wa {
+  gap: 10px;
+  padding: 13px 22px;
+}
+
+.contact__wa svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex: none;
+}
+
 .contact__links {
   display: flex;
   flex-wrap: wrap;
