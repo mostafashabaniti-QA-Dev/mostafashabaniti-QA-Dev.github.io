@@ -244,6 +244,24 @@ button:focus-visible {
   color: var(--gold);
 }
 
+.hero__credentials {
+  margin-top: 14px;
+  font-size: 11.5px;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.hero__credentials sup {
+  font-size: 0.7em;
+  letter-spacing: 0;
+}
+
+.hero__credentials span {
+  color: var(--gold);
+  margin: 0 2px;
+}
+
 .rule {
   display: inline-block;
   width: 32px;
@@ -968,6 +986,13 @@ button:focus-visible {
   .nav__links li:nth-child(2) { display: none; }
 
   .hero__title { letter-spacing: -0.03em; }
+
+  .hero__eyebrow,
+  .hero__credentials { font-size: 10px; letter-spacing: 0.1em; }
+
+  .hero__eyebrow { gap: 0 6px; }
+
+  .rule { width: 22px; margin-right: 2px; }
 
   .hero__figure { max-width: 100%; margin: 0 12px 12px 0; }
 
